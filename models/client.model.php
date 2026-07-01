@@ -34,3 +34,8 @@ $paiements = [
         'facture' => ['date' => '14/06/2026', 'reference' => 1]
     ]
 ];
+
+function ajouterClient(array $newClient, array &$clients): void {
+    $clients[] = $newClient;
+}
+
